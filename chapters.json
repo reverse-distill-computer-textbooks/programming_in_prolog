@@ -1,0 +1,107 @@
+[
+  {
+    "file": "docs/start.md",
+    "title": "Start here",
+    "part": "Guide"
+  },
+  {
+    "file": "docs/01.md",
+    "title": "1. Tutorial Introduction",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/02.md",
+    "title": "2. A Closer Look",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/03.md",
+    "title": "3. Using Data Structures",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/04.md",
+    "title": "4. Backtracking and Cut",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/05.md",
+    "title": "5. Input and Output",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/06.md",
+    "title": "6. Built-In Predicates",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/07.md",
+    "title": "7. More Example Programs",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/08.md",
+    "title": "8. Debugging Prolog Programs",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/09.md",
+    "title": "9. Using Grammar Rules",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/10.md",
+    "title": "10. The Relation of Prolog to Logic",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/11.md",
+    "title": "11. Projects in Prolog",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/appendix-a.md",
+    "title": "Appendix A. Practice Solutions",
+    "part": "Appendices"
+  },
+  {
+    "file": "docs/appendix-b.md",
+    "title": "Appendix B. Clause and Program Listings",
+    "part": "Appendices"
+  },
+  {
+    "file": "docs/appendix-c.md",
+    "title": "Appendix C. ASCII Reference",
+    "part": "Appendices"
+  },
+  {
+    "file": "docs/appendix-d.md",
+    "title": "Appendix D. Differences Across Prolog Systems",
+    "part": "Appendices"
+  },
+  {
+    "file": "docs/appendix-e.md",
+    "title": "Appendix E. Prolog on DECsystem-10",
+    "part": "Appendices"
+  },
+  {
+    "file": "docs/appendix-f.md",
+    "title": "Appendix F. Prolog on PDP-11 UNIX",
+    "part": "Appendices"
+  },
+  {
+    "file": "docs/appendix-g.md",
+    "title": "Appendix G. Prolog on LSI-11 RT-11",
+    "part": "Appendices"
+  },
+  {
+    "file": "docs/appendix-h.md",
+    "title": "Appendix H. Prolog on ICL 2980 EMAS",
+    "part": "Appendices"
+  },
+  {
+    "file": "docs/appendix-i.md",
+    "title": "Appendix I. Additional Historical Prolog Systems",
+    "part": "Appendices"
+  }
+]
